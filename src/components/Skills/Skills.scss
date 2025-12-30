@@ -1,0 +1,38 @@
+
+:root.dark {
+    --skills-bg: linear-gradient(180deg, #4B1F4E 0%, #2E2A63 60%, #1E2F6E 100%);
+}
+
+:root.light {
+    --skills-bg: #7c7979;
+}
+
+.skills {
+    padding: 0 0 50px 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--skills-bg);
+    &__container {
+        background: #151515;
+        width: 60%;
+        height: 550px;
+        border-radius: 64px;
+        text-align: center;
+        padding: 60px 50px;
+        margin-top: -40px;
+    }
+    &__title {
+        font-size: 45px;
+        font-weight: 700;
+        color: #e5e7eb;
+        margin-bottom: 15px;
+    }
+    &__name {
+        color: #e5e7eb;
+        font-size: 20px;
+        margin-top: 12px;
+        margin-bottom: 16px;
+    }
+}

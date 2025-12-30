@@ -1,0 +1,27 @@
+$Orbitron: ('Regular', 400),
+           ('Medium', 500),
+           ('Semi Bold', 600),
+           ('Bold', 700);
+
+@each $name, $weight in $Orbitron {
+    @font-face {
+        font-family: 'Orbitron';
+        src: url('../../src/assets/fonts/Orbitron-#{$name}.ttf');
+        font-weight: $weight;
+    }
+}
+
+
+$Montserrat: ('Regular', 400),
+             ('Medium', 500),
+             ('Semi Bold', 600),
+             ('Bold', 700);
+
+@each $name, $weight in $Montserrat {
+    @font-face {
+        font-family: 'Montserrat';
+        src: url('../../src/assets/fonts/Montserrat-#{$name}.ttf');
+        font-weight: $weight;
+    }
+}
+    

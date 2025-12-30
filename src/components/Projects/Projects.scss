@@ -1,0 +1,76 @@
+
+:root.dark {
+  --projects-bg: #0f172a;
+  --projects-text: #fff;
+  --scrollbar-bg: rgba(255, 255, 255, 0.1);
+  --scroll-drag-bg: linear-gradient(90deg, #6366f1, #22d3ee);
+  --card-bg: #020617;
+  --repos-text: #e5e7eb;
+}
+
+:root.light {
+  --projects-bg: #7a7474;
+  --projects-text: #0f172a;
+  --scrollbar-bg: rgba(43, 2, 2, 0.1);
+  --scroll-drag-bg: linear-gradient(90deg, #6366f1, #22d3ee);
+  --card-bg: #fff;
+  --repos-text: #0f172a;
+
+}
+
+
+.my__projects {
+  padding: 80px 0;
+  background: var(--projects-bg); 
+  color: var(--projects-text);
+  &-title {
+    text-align: center;
+    font-size: 36px; 
+    font-weight: 700;
+    margin-bottom: 50px;
+  }
+}
+
+.swiper {
+  padding-bottom: 40px;
+  &-scrollbar {
+    background: var(--scrollbar-bg);
+    height: 6px;
+    border-radius: 10px;
+    &-drag {
+        background: var(--scroll-drag-bg);
+        border-radius: 10px ;
+    }
+  }
+}
+
+.project__card {
+    padding: 40px 20px;
+    background: var(--card-bg);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    transition: 0.3;
+    &:hover {
+        transform: translateY(-12px);
+        box-shadow: 0 20px 40px rgba(99, 102, 241, 0.35);
+
+    }
+}
+
+.repos__name {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: var(--repos-text);
+}
+
+.repos__link {
+    text-decoration: none;
+    color: var(--repos-text);
+    transition: 0.3;
+    &:hover {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
