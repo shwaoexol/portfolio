@@ -1,4 +1,6 @@
 import React from 'react'
+import './Skills.scss'
+
 
 const SkillCircle = ({ percent }) => {
   const radius = 50
@@ -14,7 +16,7 @@ const SkillCircle = ({ percent }) => {
   const [start, end] = getColors()
 
   return (
-    <svg width="200" height="200" viewBox="0 0 120 120">
+    <svg width="200" height="200" viewBox="0 0 120 120" className="skills__circle">
       <defs>
         <linearGradient id={`grad-${percent}`} x1="0%" y1="0%" x2="100%" y2="0%">
           <stop offset="0%" stopColor={start} />

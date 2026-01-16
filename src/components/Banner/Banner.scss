@@ -23,9 +23,16 @@
     @media (max-width: 1000px) {
       font-size: 50px;
     }
+    @media (max-width: 550px) {
+      font-size: 35px;
+    }
   }
   &__text {
     font-size: 50px;
+    @media (max-width: 550px) {
+      font-size: 30px;
+    
+    }
   }
   &__ast-img {
     position: absolute;
@@ -44,7 +51,7 @@
     width: 16%;
     z-index: 9999;
     @media(max-width: 1000px) {
-      width: 25%;
+      width: 30%;
     }
   }
 }
@@ -71,15 +78,15 @@
   &__ast-img {
     position: absolute;
     top: 30%;
-    right: 30%;
-    width: 7%;
+    right: 20%;
+    width: 6%;
     z-index: 2;
-    @media(max-width: 1000px) {
-      width: 12%;
-      top: 22%;
+    @media (max-width: 800px) {
+      left: 85%;
     }
-    @media(max-width: 600px) {
-      top: 50%;
+    @media(max-width: 1000px) {
+      top: 52%;
+      right: 20%;
     }
   }
   &__wh-img {
@@ -87,7 +94,10 @@
     top: 20%;
     width: 50%;
     z-index: 9999;
-    @media(max-width: 600px) {
+    @media (max-width: 800px) {
+      width: 60%;
+    }
+    @media(max-width: 1000px) {
       top: 50%;
     }
   }

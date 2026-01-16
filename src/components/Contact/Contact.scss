@@ -21,10 +21,17 @@
     &__title {
         font-size: 54px;
         margin-bottom: 10px;
+        @media (max-width: 500px) {
+            font-size: 35px;
+        }
     }
     &__text {
         font-size: 20px;
         opacity: 1;
+        @media (max-width: 500px) {
+            font-size: 18px;
+            text-align: center;
+        }
     }
     &__email,
     &__number {
@@ -34,16 +41,25 @@
     }
     &__resume {
         font-size: 20px;
+        text-align: center;
         a {
             text-decoration: none;
             color: var(--contact-text);
         }
+        @media (max-width: 500px) {
+            font-size: 18px;
+        }
     }
     &__bottom-text {
         font-size: 20px;
+        padding: 0 10px;
+        text-align: center;
         a {
             text-decoration: none;
             color: var(--contact-text);
+        }
+        @media (max-width: 500px) {
+            font-size: 18px;
         }
     }
 }

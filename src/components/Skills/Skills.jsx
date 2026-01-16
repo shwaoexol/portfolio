@@ -5,7 +5,7 @@ import { Navigation, Pagination } from 'swiper/modules'
 import 'swiper/css'
 import 'swiper/css/navigation'
 import 'swiper/css/pagination'
-import SkillCircle from '../SkillCircle/SkillCircle'
+import SkillCircle from './SkillCircle'
 import { useTranslation } from 'react-i18next'
 
 
@@ -38,7 +38,7 @@ const Skills = () => {
           slidesPerView="auto"
           speed={800}
           slideToClickedSlide
-          spaceBetween={60}
+          spaceBetween={40}
           pagination={{ clickable: true }}
           navigation
           className="skills__slider"

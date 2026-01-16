@@ -8,7 +8,6 @@
 }
 
 .skills {
-    padding: 0 0 50px 0;
     position: relative;
     display: flex;
     align-items: center;
@@ -22,6 +21,9 @@
         text-align: center;
         padding: 60px 50px;
         margin-top: -40px;
+        @media (max-width: 500px) {
+            width: 85%;
+        }
     }
     &__title {
         font-size: 45px;
@@ -34,5 +36,11 @@
         font-size: 20px;
         margin-top: 12px;
         margin-bottom: 16px;
+    }
+}
+
+.swiper-navigation-icon {
+    @media (max-width: 650px) {
+        display: none;
     }
 }
